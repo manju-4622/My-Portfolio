@@ -23,7 +23,7 @@ function Hero() {
         </h1>
 
         <h2>
-          Java Full Stack Developer
+          Aspiring Java Full Stack Developer
         </h2>
 
         <p className="hero-description">
